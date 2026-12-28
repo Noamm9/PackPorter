@@ -1,0 +1,4564 @@
+{
+"gui/sprites/advancements/box_obtained": {
+"sheet": "gui/advancements/widgets.png",
+"rect": [
+0,
+0,
+200,
+26
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/box_unobtained": {
+"sheet": "gui/advancements/widgets.png",
+"rect": [
+0,
+26,
+200,
+26
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/challenge_frame_obtained": {
+"sheet": "gui/advancements/widgets.png",
+"rect": [
+26,
+128,
+26,
+26
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/challenge_frame_unobtained": {
+"sheet": "gui/advancements/widgets.png",
+"rect": [
+26,
+154,
+26,
+26
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/goal_frame_obtained": {
+"sheet": "gui/advancements/widgets.png",
+"rect": [
+52,
+128,
+26,
+26
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/goal_frame_unobtained": {
+"sheet": "gui/advancements/widgets.png",
+"rect": [
+52,
+154,
+26,
+26
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_above_left": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+0,
+0,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_above_left_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+0,
+32,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_above_middle": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+28,
+0,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_above_middle_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+28,
+32,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_above_right": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+56,
+0,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_above_right_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+56,
+32,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_below_left": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+84,
+0,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_below_left_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+84,
+32,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_below_middle": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+112,
+0,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_below_middle_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+112,
+32,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_below_right": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+140,
+0,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_below_right_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+140,
+32,
+28,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_left_bottom": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+0,
+64,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_left_bottom_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+64,
+92,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_left_middle": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+0,
+64,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_left_middle_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+32,
+92,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_left_top": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+0,
+64,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_left_top_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+0,
+92,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_right_bottom": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+96,
+64,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_right_bottom_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+160,
+92,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_right_middle": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+96,
+64,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_right_middle_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+128,
+92,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_right_top": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+96,
+64,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/tab_right_top_selected": {
+"sheet": "gui/advancements/tabs.png",
+"rect": [
+96,
+92,
+32,
+28
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/task_frame_obtained": {
+"sheet": "gui/advancements/widgets.png",
+"rect": [
+0,
+128,
+26,
+26
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/task_frame_unobtained": {
+"sheet": "gui/advancements/widgets.png",
+"rect": [
+0,
+154,
+26,
+26
+],
+"since": "1.9"
+},
+"gui/sprites/advancements/title_box": {
+"sheet": "gui/advancements/widgets.png",
+"rect": [
+0,
+52,
+200,
+26
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/blue_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+10,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/blue_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+15,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/green_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+30,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/green_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+35,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/notched_10_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+90,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/notched_10_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+95,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/notched_12_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+100,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/notched_12_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+105,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/notched_20_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+110,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/notched_20_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+115,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/notched_6_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+80,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/notched_6_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+85,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/pink_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+0,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/pink_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+5,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/purple_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+50,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/purple_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+55,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/red_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+20,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/red_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+25,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/white_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+60,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/white_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+65,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/yellow_background": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+40,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/boss_bar/yellow_progress": {
+"sheet": "gui/bars.png",
+"rect": [
+0,
+45,
+182,
+5
+],
+"since": "1.9"
+},
+"gui/sprites/container/anvil/error": {
+"sheet": "gui/container/anvil.png",
+"rect": [
+176,
+0,
+28,
+21
+],
+"since": "1.8"
+},
+"gui/sprites/container/anvil/text_field": {
+"sheet": "gui/container/anvil.png",
+"rect": [
+0,
+166,
+110,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/container/anvil/text_field_disabled": {
+"sheet": "gui/container/anvil.png",
+"rect": [
+0,
+182,
+110,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/container/beacon/button": {
+"sheet": "gui/container/beacon.png",
+"rect": [
+0,
+219,
+22,
+22
+],
+"since": "1.8"
+},
+"gui/sprites/container/beacon/button_disabled": {
+"sheet": "gui/container/beacon.png",
+"rect": [
+44,
+219,
+22,
+22
+],
+"since": "1.8"
+},
+"gui/sprites/container/beacon/button_highlighted": {
+"sheet": "gui/container/beacon.png",
+"rect": [
+66,
+219,
+22,
+22
+],
+"since": "1.8"
+},
+"gui/sprites/container/beacon/button_selected": {
+"sheet": "gui/container/beacon.png",
+"rect": [
+22,
+219,
+22,
+22
+],
+"since": "1.8"
+},
+"gui/sprites/container/beacon/cancel": {
+"sheet": "gui/container/beacon.png",
+"rect": [
+112,
+220,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/container/beacon/confirm": {
+"sheet": "gui/container/beacon.png",
+"rect": [
+90,
+220,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/container/blast_furnace/burn_progress": {
+"sheet": "gui/container/furnace.png",
+"rect": [
+176,
+14,
+24,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/container/blast_furnace/lit_progress": {
+"sheet": "gui/container/furnace.png",
+"rect": [
+176,
+0,
+14,
+14
+],
+"since": "1.8"
+},
+"gui/sprites/container/brewing_stand/brew_progress": {
+"sheet": "gui/container/brewing_stand.png",
+"rect": [
+176,
+0,
+9,
+28
+],
+"since": "1.8"
+},
+"gui/sprites/container/brewing_stand/bubbles": {
+"sheet": "gui/container/brewing_stand.png",
+"rect": [
+185,
+0,
+12,
+29
+],
+"since": "1.8"
+},
+"gui/sprites/container/brewing_stand/fuel_length": {
+"sheet": "gui/container/brewing_stand.png",
+"rect": [
+176,
+29,
+18,
+4
+],
+"since": "1.9"
+},
+"gui/sprites/container/cartography_table/duplicated_map": {
+"sheet": "gui/container/cartography_table.png",
+"rect": [
+176,
+132,
+50,
+66
+],
+"since": "1.14"
+},
+"gui/sprites/container/cartography_table/error": {
+"sheet": "gui/container/anvil.png",
+"rect": [
+176,
+0,
+28,
+21
+],
+"since": "1.8"
+},
+"gui/sprites/container/cartography_table/locked": {
+"sheet": "gui/container/cartography_table.png",
+"rect": [
+52,
+214,
+10,
+14
+],
+"since": "1.14"
+},
+"gui/sprites/container/cartography_table/map": {
+"sheet": "gui/container/cartography_table.png",
+"rect": [
+176,
+0,
+66,
+66
+],
+"since": "1.14"
+},
+"gui/sprites/container/cartography_table/scaled_map": {
+"sheet": "gui/container/cartography_table.png",
+"rect": [
+176,
+66,
+66,
+66
+],
+"since": "1.14"
+},
+"gui/sprites/container/creative_inventory/scroller": {
+"sheet": "gui/container/creative_inventory/tabs.png",
+"rect": [
+232,
+0,
+12,
+15
+],
+"since": "1.8"
+},
+"gui/sprites/container/creative_inventory/scroller_disabled": {
+"sheet": "gui/container/creative_inventory/tabs.png",
+"rect": [
+244,
+0,
+12,
+15
+],
+"since": "1.8"
+},
+"gui/sprites/container/enchanting_table/enchantment_slot": {
+"sheet": "gui/container/enchanting_table.png",
+"rect": [
+0,
+166,
+108,
+19
+],
+"since": "1.8"
+},
+"gui/sprites/container/enchanting_table/enchantment_slot_disabled": {
+"sheet": "gui/container/enchanting_table.png",
+"rect": [
+0,
+185,
+108,
+19
+],
+"since": "1.8"
+},
+"gui/sprites/container/enchanting_table/enchantment_slot_highlighted": {
+"sheet": "gui/container/enchanting_table.png",
+"rect": [
+0,
+204,
+108,
+19
+],
+"since": "1.8"
+},
+"gui/sprites/container/enchanting_table/level_1": {
+"sheet": "gui/container/enchanting_table.png",
+"rect": [
+0,
+223,
+16,
+16
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/container/enchanting_table/level_1_disabled": {
+"sheet": "gui/container/enchanting_table.png",
+"rect": [
+0,
+239,
+16,
+16
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/container/enchanting_table/level_2": {
+"sheet": "gui/container/enchanting_table.png",
+"rect": [
+16,
+223,
+16,
+16
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/container/enchanting_table/level_2_disabled": {
+"sheet": "gui/container/enchanting_table.png",
+"rect": [
+16,
+239,
+16,
+16
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/container/enchanting_table/level_3": {
+"sheet": "gui/container/enchanting_table.png",
+"rect": [
+32,
+223,
+16,
+16
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/container/enchanting_table/level_3_disabled": {
+"sheet": "gui/container/enchanting_table.png",
+"rect": [
+32,
+239,
+16,
+16
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/container/furnace/burn_progress": {
+"sheet": "gui/container/furnace.png",
+"rect": [
+176,
+14,
+24,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/container/furnace/lit_progress": {
+"sheet": "gui/container/furnace.png",
+"rect": [
+176,
+0,
+14,
+14
+],
+"since": "1.8"
+},
+"gui/sprites/container/grindstone/error": {
+"sheet": "gui/container/anvil.png",
+"rect": [
+176,
+0,
+28,
+21
+],
+"since": "1.8"
+},
+"gui/sprites/container/horse/chest_slots": {
+"sheet": "gui/container/horse.png",
+"rect": [
+0,
+166,
+90,
+54
+],
+"since": "1.8"
+},
+"gui/sprites/container/loom/pattern": {
+"sheet": "gui/container/loom.png",
+"rect": [
+0,
+166,
+14,
+14
+],
+"since": "1.14"
+},
+"gui/sprites/container/loom/pattern_highlighted": {
+"sheet": "gui/container/loom.png",
+"rect": [
+0,
+194,
+14,
+14
+],
+"since": "1.14"
+},
+"gui/sprites/container/loom/pattern_selected": {
+"sheet": "gui/container/loom.png",
+"rect": [
+0,
+180,
+14,
+14
+],
+"since": "1.14"
+},
+"gui/sprites/container/loom/scroller": {
+"sheet": "gui/container/creative_inventory/tabs.png",
+"rect": [
+232,
+0,
+12,
+15
+],
+"since": "1.8"
+},
+"gui/sprites/container/loom/scroller_disabled": {
+"sheet": "gui/container/creative_inventory/tabs.png",
+"rect": [
+244,
+0,
+12,
+15
+],
+"since": "1.8"
+},
+"gui/sprites/container/slot": {
+"sheet": "gui/container/generic_54.png",
+"rect": [
+7,
+17,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/container/smithing/error": {
+"sheet": "gui/container/anvil.png",
+"rect": [
+176,
+0,
+28,
+21
+],
+"since": "1.8"
+},
+"gui/sprites/container/smoker/burn_progress": {
+"sheet": "gui/container/furnace.png",
+"rect": [
+176,
+14,
+24,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/container/smoker/lit_progress": {
+"sheet": "gui/container/furnace.png",
+"rect": [
+176,
+0,
+14,
+14
+],
+"since": "1.8"
+},
+"gui/sprites/container/stonecutter/recipe": {
+"sheet": "gui/container/stonecutter.png",
+"rect": [
+0,
+166,
+16,
+18
+],
+"since": "1.14"
+},
+"gui/sprites/container/stonecutter/recipe_highlighted": {
+"sheet": "gui/container/stonecutter.png",
+"rect": [
+0,
+202,
+16,
+18
+],
+"since": "1.14"
+},
+"gui/sprites/container/stonecutter/recipe_selected": {
+"sheet": "gui/container/stonecutter.png",
+"rect": [
+0,
+184,
+16,
+18
+],
+"since": "1.14"
+},
+"gui/sprites/container/stonecutter/scroller": {
+"sheet": "gui/container/creative_inventory/tabs.png",
+"rect": [
+232,
+0,
+12,
+15
+],
+"since": "1.8"
+},
+"gui/sprites/container/stonecutter/scroller_disabled": {
+"sheet": "gui/container/creative_inventory/tabs.png",
+"rect": [
+244,
+0,
+12,
+15
+],
+"since": "1.8"
+},
+"gui/sprites/container/villager/discount_strikethrough": {
+"sheet": "gui/container/villager2.png",
+"rect": [
+0,
+176,
+9,
+2
+],
+"since": "1.14"
+},
+"gui/sprites/container/villager/experience_bar_background": {
+"sheet": "gui/container/villager2.png",
+"rect": [
+0,
+186,
+102,
+5
+],
+"since": "1.14"
+},
+"gui/sprites/container/villager/experience_bar_current": {
+"sheet": "gui/container/villager2.png",
+"rect": [
+0,
+191,
+102,
+5
+],
+"since": "1.14"
+},
+"gui/sprites/container/villager/out_of_stock": {
+"sheet": "gui/container/villager.png",
+"rect": [
+211,
+0,
+28,
+21
+],
+"since": "1.8"
+},
+"gui/sprites/container/villager/scroller": {
+"sheet": "gui/container/villager2.png",
+"rect": [
+0,
+199,
+6,
+27
+],
+"since": "1.14"
+},
+"gui/sprites/container/villager/scroller_disabled": {
+"sheet": "gui/container/villager2.png",
+"rect": [
+6,
+199,
+6,
+27
+],
+"since": "1.14"
+},
+"gui/sprites/container/villager/trade_arrow_out_of_stock": {
+"sheet": "gui/container/villager2.png",
+"rect": [
+25,
+171,
+10,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/dialog/warning_button": {
+"sheet": "gui/report_button.png",
+"rect": [
+0,
+0,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/dialog/warning_button_disabled": {
+"sheet": "gui/report_button.png",
+"rect": [
+0,
+40,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/dialog/warning_button_highlighted": {
+"sheet": "gui/report_button.png",
+"rect": [
+0,
+20,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/friends/button": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+66,
+200,
+20
+],
+"since": "1.8"
+},
+"gui/sprites/friends/button_disabled": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+46,
+200,
+20
+],
+"since": "1.8"
+},
+"gui/sprites/friends/button_highlighted": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+86,
+200,
+20
+],
+"since": "1.8"
+},
+"gui/sprites/gamemode_switcher/selection": {
+"sheet": "gui/container/gamemode_switcher.png",
+"rect": [
+26,
+75,
+26,
+26
+],
+"since": "1.14"
+},
+"gui/sprites/gamemode_switcher/slot": {
+"sheet": "gui/container/gamemode_switcher.png",
+"rect": [
+0,
+75,
+26,
+26
+],
+"since": "1.14"
+},
+"gui/sprites/hud/air": {
+"sheet": "gui/icons.png",
+"rect": [
+16,
+18,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/air_bursting": {
+"sheet": "gui/icons.png",
+"rect": [
+25,
+18,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/armor_empty": {
+"sheet": "gui/icons.png",
+"rect": [
+16,
+9,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/armor_full": {
+"sheet": "gui/icons.png",
+"rect": [
+34,
+9,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/armor_half": {
+"sheet": "gui/icons.png",
+"rect": [
+25,
+9,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/crosshair": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+0,
+15,
+15
+],
+"since": "1.8"
+},
+"gui/sprites/hud/crosshair_attack_indicator_background": {
+"sheet": "gui/icons.png",
+"rect": [
+36,
+94,
+16,
+4
+],
+"since": "1.9"
+},
+"gui/sprites/hud/crosshair_attack_indicator_full": {
+"sheet": "gui/icons.png",
+"rect": [
+68,
+94,
+16,
+16
+],
+"since": "1.9"
+},
+"gui/sprites/hud/crosshair_attack_indicator_progress": {
+"sheet": "gui/icons.png",
+"rect": [
+52,
+94,
+16,
+4
+],
+"since": "1.9"
+},
+"gui/sprites/hud/effect_background": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+141,
+166,
+24,
+24
+],
+"since": "1.9"
+},
+"gui/sprites/hud/effect_background_ambient": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+165,
+166,
+24,
+24
+],
+"since": "1.9"
+},
+"gui/sprites/hud/experience_bar_background": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+64,
+182,
+5
+],
+"since": "1.8"
+},
+"gui/sprites/hud/experience_bar_progress": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+69,
+182,
+5
+],
+"since": "1.8"
+},
+"gui/sprites/hud/food_empty": {
+"sheet": "gui/icons.png",
+"rect": [
+16,
+27,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/food_empty_hunger": {
+"sheet": "gui/icons.png",
+"rect": [
+133,
+27,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/food_full": {
+"sheet": "gui/icons.png",
+"rect": [
+52,
+27,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/food_full_hunger": {
+"sheet": "gui/icons.png",
+"rect": [
+88,
+27,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/food_half": {
+"sheet": "gui/icons.png",
+"rect": [
+61,
+27,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/food_half_hunger": {
+"sheet": "gui/icons.png",
+"rect": [
+97,
+27,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/absorbing_full": {
+"sheet": "gui/icons.png",
+"rect": [
+160,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/absorbing_full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+160,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/absorbing_half": {
+"sheet": "gui/icons.png",
+"rect": [
+169,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/absorbing_half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+169,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/absorbing_hardcore_full": {
+"sheet": "gui/icons.png",
+"rect": [
+160,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/absorbing_hardcore_full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+160,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/absorbing_hardcore_half": {
+"sheet": "gui/icons.png",
+"rect": [
+169,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/absorbing_hardcore_half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+169,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/container": {
+"sheet": "gui/icons.png",
+"rect": [
+16,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/container_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+25,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/container_hardcore": {
+"sheet": "gui/icons.png",
+"rect": [
+16,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/container_hardcore_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+25,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/frozen_full": {
+"sheet": "gui/icons.png",
+"rect": [
+178,
+0,
+9,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/hud/heart/frozen_full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+178,
+0,
+9,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/hud/heart/frozen_half": {
+"sheet": "gui/icons.png",
+"rect": [
+187,
+0,
+9,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/hud/heart/frozen_half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+187,
+0,
+9,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/hud/heart/frozen_hardcore_full": {
+"sheet": "gui/icons.png",
+"rect": [
+178,
+45,
+9,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/hud/heart/frozen_hardcore_full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+178,
+45,
+9,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/hud/heart/frozen_hardcore_half": {
+"sheet": "gui/icons.png",
+"rect": [
+187,
+45,
+9,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/hud/heart/frozen_hardcore_half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+187,
+45,
+9,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/hud/heart/full": {
+"sheet": "gui/icons.png",
+"rect": [
+52,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+70,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/half": {
+"sheet": "gui/icons.png",
+"rect": [
+61,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+79,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/hardcore_full": {
+"sheet": "gui/icons.png",
+"rect": [
+52,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/hardcore_full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+70,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/hardcore_half": {
+"sheet": "gui/icons.png",
+"rect": [
+61,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/hardcore_half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+79,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/poisoned_full": {
+"sheet": "gui/icons.png",
+"rect": [
+88,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/poisoned_full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+106,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/poisoned_half": {
+"sheet": "gui/icons.png",
+"rect": [
+97,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/poisoned_half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+115,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/poisoned_hardcore_full": {
+"sheet": "gui/icons.png",
+"rect": [
+88,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/poisoned_hardcore_full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+106,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/poisoned_hardcore_half": {
+"sheet": "gui/icons.png",
+"rect": [
+97,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/poisoned_hardcore_half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+115,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/vehicle_container": {
+"sheet": "gui/icons.png",
+"rect": [
+52,
+9,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/vehicle_full": {
+"sheet": "gui/icons.png",
+"rect": [
+88,
+9,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/vehicle_half": {
+"sheet": "gui/icons.png",
+"rect": [
+97,
+9,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/withered_full": {
+"sheet": "gui/icons.png",
+"rect": [
+124,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/withered_full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+142,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/withered_half": {
+"sheet": "gui/icons.png",
+"rect": [
+133,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/withered_half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+151,
+0,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/withered_hardcore_full": {
+"sheet": "gui/icons.png",
+"rect": [
+124,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/withered_hardcore_full_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+142,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/withered_hardcore_half": {
+"sheet": "gui/icons.png",
+"rect": [
+133,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/heart/withered_hardcore_half_blinking": {
+"sheet": "gui/icons.png",
+"rect": [
+151,
+45,
+9,
+9
+],
+"since": "1.8"
+},
+"gui/sprites/hud/hotbar": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+0,
+182,
+22
+],
+"since": "1.8"
+},
+"gui/sprites/hud/hotbar_attack_indicator_background": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+94,
+18,
+18
+],
+"since": "1.9"
+},
+"gui/sprites/hud/hotbar_attack_indicator_progress": {
+"sheet": "gui/icons.png",
+"rect": [
+18,
+94,
+18,
+18
+],
+"since": "1.9"
+},
+"gui/sprites/hud/hotbar_offhand_left": {
+"sheet": "gui/widgets.png",
+"rect": [
+24,
+22,
+29,
+24
+],
+"since": "1.9"
+},
+"gui/sprites/hud/hotbar_offhand_right": {
+"sheet": "gui/widgets.png",
+"rect": [
+53,
+22,
+29,
+24
+],
+"since": "1.9"
+},
+"gui/sprites/hud/hotbar_selection": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+22,
+24,
+23
+],
+"since": "1.8"
+},
+"gui/sprites/hud/jump_bar_background": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+84,
+182,
+5
+],
+"since": "1.8"
+},
+"gui/sprites/hud/jump_bar_cooldown": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+74,
+182,
+5
+],
+"since": "1.8"
+},
+"gui/sprites/hud/jump_bar_progress": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+89,
+182,
+5
+],
+"since": "1.8"
+},
+"gui/sprites/icon/chat_modified": {
+"sheet": "gui/chat_tags.png",
+"rect": [
+0,
+0,
+9,
+9
+],
+"since": "1.14"
+},
+"gui/sprites/icon/checkmark": {
+"sheet": "gui/checkmark.png",
+"rect": [
+0,
+0,
+9,
+8
+],
+"since": "1.14"
+},
+"gui/sprites/icon/info": {
+"sheet": "gui/info_icon.png",
+"rect": [
+0,
+0,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/icon/ping_1": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+47,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/icon/ping_2": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+39,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/icon/ping_3": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+31,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/icon/ping_4": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+23,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/icon/ping_5": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+15,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/icon/ping_unknown": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+55,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/icon/search": {
+"sheet": "gui/social_interactions.png",
+"rect": [
+243,
+1,
+12,
+12
+],
+"since": "1.14"
+},
+"gui/sprites/icon/unseen_notification": {
+"sheet": "gui/unseen_notification.png",
+"rect": [
+0,
+0,
+10,
+10
+],
+"since": "1.14"
+},
+"gui/sprites/notification/1": {
+"sheet": "gui/widgets.png",
+"rect": [
+198,
+22,
+8,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/notification/2": {
+"sheet": "gui/widgets.png",
+"rect": [
+206,
+22,
+8,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/notification/3": {
+"sheet": "gui/widgets.png",
+"rect": [
+214,
+22,
+8,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/notification/4": {
+"sheet": "gui/widgets.png",
+"rect": [
+222,
+22,
+8,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/notification/5": {
+"sheet": "gui/widgets.png",
+"rect": [
+230,
+22,
+8,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/pause_menu/social_interactions": {
+"sheet": "gui/toasts.png",
+"rect": [
+216,
+20,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/button": {
+"sheet": "gui/recipe_button.png",
+"rect": [
+0,
+0,
+20,
+18
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/button_highlighted": {
+"sheet": "gui/recipe_button.png",
+"rect": [
+0,
+19,
+20,
+18
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/crafting_overlay": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+152,
+78,
+24,
+24
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/crafting_overlay_disabled": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+178,
+78,
+24,
+24
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/crafting_overlay_disabled_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+178,
+104,
+24,
+24
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/crafting_overlay_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+152,
+104,
+24,
+24
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/filter_disabled": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+152,
+41,
+26,
+16
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/filter_disabled_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+152,
+59,
+26,
+16
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/filter_enabled": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+180,
+41,
+26,
+16
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/filter_enabled_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+180,
+59,
+26,
+16
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/furnace_filter_disabled": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+152,
+182,
+26,
+16
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/furnace_filter_disabled_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+152,
+200,
+26,
+16
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/furnace_filter_enabled": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+180,
+182,
+26,
+16
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/furnace_filter_enabled_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+180,
+200,
+26,
+16
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/furnace_overlay": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+152,
+130,
+24,
+24
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/furnace_overlay_disabled": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+178,
+130,
+24,
+24
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/furnace_overlay_disabled_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+178,
+156,
+24,
+24
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/furnace_overlay_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+152,
+156,
+24,
+24
+],
+"since": "1.14"
+},
+"gui/sprites/recipe_book/overlay_recipe": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+82,
+208,
+32,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/page_backward": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+14,
+208,
+12,
+17
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/page_backward_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+14,
+226,
+12,
+17
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/page_forward": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+1,
+208,
+12,
+17
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/page_forward_highlighted": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+1,
+226,
+12,
+17
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/slot_craftable": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+29,
+206,
+25,
+25
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/slot_many_craftable": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+29,
+231,
+25,
+25
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/slot_many_uncraftable": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+54,
+206,
+25,
+25
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/slot_uncraftable": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+54,
+206,
+25,
+25
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/tab": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+153,
+2,
+35,
+27
+],
+"since": "1.9"
+},
+"gui/sprites/recipe_book/tab_selected": {
+"sheet": "gui/recipe_book.png",
+"rect": [
+188,
+2,
+35,
+27
+],
+"since": "1.9"
+},
+"gui/sprites/server_list/incompatible": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+55,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/join": {
+"sheet": "gui/server_selection.png",
+"rect": [
+0,
+0,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/join_highlighted": {
+"sheet": "gui/server_selection.png",
+"rect": [
+0,
+32,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/move_down": {
+"sheet": "gui/server_selection.png",
+"rect": [
+64,
+0,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/move_down_highlighted": {
+"sheet": "gui/server_selection.png",
+"rect": [
+64,
+32,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/move_up": {
+"sheet": "gui/server_selection.png",
+"rect": [
+96,
+0,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/move_up_highlighted": {
+"sheet": "gui/server_selection.png",
+"rect": [
+96,
+32,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/ping_1": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+47,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/ping_2": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+39,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/ping_3": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+31,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/ping_4": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+23,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/ping_5": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+15,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/pinging_1": {
+"sheet": "gui/icons.png",
+"rect": [
+10,
+176,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/pinging_2": {
+"sheet": "gui/icons.png",
+"rect": [
+10,
+184,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/pinging_3": {
+"sheet": "gui/icons.png",
+"rect": [
+10,
+192,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/pinging_4": {
+"sheet": "gui/icons.png",
+"rect": [
+10,
+200,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/pinging_5": {
+"sheet": "gui/icons.png",
+"rect": [
+10,
+208,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/server_list/unreachable": {
+"sheet": "gui/icons.png",
+"rect": [
+0,
+55,
+10,
+8
+],
+"since": "1.8"
+},
+"gui/sprites/social_interactions/background": {
+"sheet": "gui/social_interactions.png",
+"rect": [
+1,
+1,
+236,
+34
+],
+"since": "1.14"
+},
+"gui/sprites/social_interactions/mute_button": {
+"sheet": "gui/social_interactions.png",
+"rect": [
+0,
+38,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/social_interactions/mute_button_highlighted": {
+"sheet": "gui/social_interactions.png",
+"rect": [
+0,
+58,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/social_interactions/report_button": {
+"sheet": "gui/report_button.png",
+"rect": [
+0,
+0,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/social_interactions/report_button_disabled": {
+"sheet": "gui/report_button.png",
+"rect": [
+0,
+40,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/social_interactions/report_button_highlighted": {
+"sheet": "gui/report_button.png",
+"rect": [
+0,
+20,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/social_interactions/unmute_button": {
+"sheet": "gui/social_interactions.png",
+"rect": [
+20,
+38,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/social_interactions/unmute_button_highlighted": {
+"sheet": "gui/social_interactions.png",
+"rect": [
+20,
+58,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/spectator/close": {
+"sheet": "gui/spectator_widgets.png",
+"rect": [
+128,
+0,
+16,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/spectator/scroll_left": {
+"sheet": "gui/spectator_widgets.png",
+"rect": [
+144,
+0,
+16,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/spectator/scroll_right": {
+"sheet": "gui/spectator_widgets.png",
+"rect": [
+160,
+0,
+16,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/spectator/teleport_to_player": {
+"sheet": "gui/spectator_widgets.png",
+"rect": [
+0,
+0,
+16,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/spectator/teleport_to_team": {
+"sheet": "gui/spectator_widgets.png",
+"rect": [
+16,
+0,
+16,
+16
+],
+"since": "1.8"
+},
+"gui/sprites/statistics/block_mined": {
+"sheet": "gui/container/stats_icons.png",
+"rect": [
+54,
+18,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/statistics/header": {
+"sheet": "gui/container/stats_icons.png",
+"rect": [
+0,
+18,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/statistics/item_broken": {
+"sheet": "gui/container/stats_icons.png",
+"rect": [
+72,
+18,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/statistics/item_crafted": {
+"sheet": "gui/container/stats_icons.png",
+"rect": [
+18,
+18,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/statistics/item_dropped": {
+"sheet": "gui/container/stats_icons.png",
+"rect": [
+108,
+18,
+18,
+18
+],
+"since": "1.9"
+},
+"gui/sprites/statistics/item_picked_up": {
+"sheet": "gui/container/stats_icons.png",
+"rect": [
+90,
+18,
+18,
+18
+],
+"since": "1.9"
+},
+"gui/sprites/statistics/item_used": {
+"sheet": "gui/container/stats_icons.png",
+"rect": [
+36,
+18,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/statistics/sort_down": {
+"sheet": "gui/container/stats_icons.png",
+"rect": [
+18,
+0,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/statistics/sort_up": {
+"sheet": "gui/container/stats_icons.png",
+"rect": [
+36,
+0,
+18,
+18
+],
+"since": "1.8"
+},
+"gui/sprites/toast/advancement": {
+"sheet": "gui/toasts.png",
+"rect": [
+0,
+0,
+160,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/toast/mouse": {
+"sheet": "gui/toasts.png",
+"rect": [
+196,
+0,
+20,
+20
+],
+"since": "1.9"
+},
+"gui/sprites/toast/movement_keys": {
+"sheet": "gui/toasts.png",
+"rect": [
+176,
+0,
+20,
+20
+],
+"since": "1.9"
+},
+"gui/sprites/toast/now_playing": {
+"sheet": "gui/toasts.png",
+"rect": [
+0,
+0,
+160,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/toast/recipe": {
+"sheet": "gui/toasts.png",
+"rect": [
+0,
+32,
+160,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/toast/recipe_book": {
+"sheet": "gui/toasts.png",
+"rect": [
+176,
+20,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/toast/right_click": {
+"sheet": "gui/toasts.png",
+"rect": [
+236,
+20,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/toast/social_interactions": {
+"sheet": "gui/toasts.png",
+"rect": [
+216,
+20,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/toast/tree": {
+"sheet": "gui/toasts.png",
+"rect": [
+216,
+0,
+20,
+20
+],
+"since": "1.9"
+},
+"gui/sprites/toast/tutorial": {
+"sheet": "gui/toasts.png",
+"rect": [
+0,
+96,
+160,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/transferable_list/move_down": {
+"sheet": "gui/server_selection.png",
+"rect": [
+49,
+0,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/transferable_list/move_down_highlighted": {
+"sheet": "gui/server_selection.png",
+"rect": [
+49,
+32,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/transferable_list/move_up": {
+"sheet": "gui/server_selection.png",
+"rect": [
+81,
+0,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/transferable_list/move_up_highlighted": {
+"sheet": "gui/server_selection.png",
+"rect": [
+81,
+32,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/transferable_list/select": {
+"sheet": "gui/world_selection.png",
+"rect": [
+0,
+0,
+32,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/transferable_list/select_highlighted": {
+"sheet": "gui/world_selection.png",
+"rect": [
+0,
+32,
+32,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/transferable_list/unselect": {
+"sheet": "gui/server_selection.png",
+"rect": [
+32,
+0,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/transferable_list/unselect_highlighted": {
+"sheet": "gui/server_selection.png",
+"rect": [
+32,
+32,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/widget/button": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+66,
+200,
+20
+],
+"since": "1.8"
+},
+"gui/sprites/widget/button_disabled": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+46,
+200,
+20
+],
+"since": "1.8"
+},
+"gui/sprites/widget/button_highlighted": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+86,
+200,
+20
+],
+"since": "1.8"
+},
+"gui/sprites/widget/checkbox": {
+"sheet": "gui/checkbox.png",
+"rect": [
+0,
+0,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/widget/checkbox_highlighted": {
+"sheet": "gui/checkbox.png",
+"rect": [
+20,
+0,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/widget/checkbox_selected": {
+"sheet": "gui/checkbox.png",
+"rect": [
+0,
+20,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/widget/checkbox_selected_highlighted": {
+"sheet": "gui/checkbox.png",
+"rect": [
+20,
+20,
+20,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/widget/locked_button": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+146,
+20,
+20
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/widget/locked_button_disabled": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+186,
+20,
+20
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/widget/locked_button_highlighted": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+166,
+20,
+20
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/widget/page_backward": {
+"sheet": "gui/book.png",
+"rect": [
+0,
+205,
+23,
+13
+],
+"since": "1.8"
+},
+"gui/sprites/widget/page_backward_highlighted": {
+"sheet": "gui/book.png",
+"rect": [
+23,
+205,
+23,
+13
+],
+"since": "1.8"
+},
+"gui/sprites/widget/page_forward": {
+"sheet": "gui/book.png",
+"rect": [
+0,
+192,
+23,
+13
+],
+"since": "1.8"
+},
+"gui/sprites/widget/page_forward_highlighted": {
+"sheet": "gui/book.png",
+"rect": [
+23,
+192,
+23,
+13
+],
+"since": "1.8"
+},
+"gui/sprites/widget/realms_button_disabled": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+46,
+200,
+20
+],
+"since": "1.8"
+},
+"gui/sprites/widget/slider": {
+"sheet": "gui/widgets.png",
+"rect": [
+0,
+46,
+200,
+20
+],
+"since": "1.8"
+},
+"gui/sprites/widget/slider_highlighted": {
+"sheet": "gui/slider.png",
+"rect": [
+0,
+20,
+200,
+20
+],
+"since": "1.14"
+},
+"gui/sprites/widget/unlocked_button": {
+"sheet": "gui/widgets.png",
+"rect": [
+20,
+146,
+20,
+20
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/widget/unlocked_button_disabled": {
+"sheet": "gui/widgets.png",
+"rect": [
+20,
+186,
+20,
+20
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/widget/unlocked_button_highlighted": {
+"sheet": "gui/widgets.png",
+"rect": [
+20,
+166,
+20,
+20
+],
+"since": "1.8",
+"late": true
+},
+"gui/sprites/world_list/error": {
+"sheet": "gui/world_selection.png",
+"rect": [
+64,
+0,
+32,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/world_list/error_highlighted": {
+"sheet": "gui/world_selection.png",
+"rect": [
+96,
+32,
+32,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/world_list/join": {
+"sheet": "gui/world_selection.png",
+"rect": [
+0,
+0,
+32,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/world_list/join_highlighted": {
+"sheet": "gui/world_selection.png",
+"rect": [
+0,
+32,
+32,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/world_list/marked_join": {
+"sheet": "gui/server_selection.png",
+"rect": [
+0,
+0,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/world_list/marked_join_highlighted": {
+"sheet": "gui/server_selection.png",
+"rect": [
+0,
+32,
+32,
+32
+],
+"since": "1.8"
+},
+"gui/sprites/world_list/warning": {
+"sheet": "gui/world_selection.png",
+"rect": [
+64,
+0,
+32,
+32
+],
+"since": "1.9"
+},
+"gui/sprites/world_list/warning_highlighted": {
+"sheet": "gui/world_selection.png",
+"rect": [
+64,
+32,
+32,
+32
+],
+"since": "1.9"
+},
+"map/decorations/black_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+72,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/blue_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+40,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/blue_marker": {
+"sheet": "map/map_icons.png",
+"rect": [
+24,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"map/decorations/brown_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+48,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/cyan_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+24,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/frame": {
+"sheet": "map/map_icons.png",
+"rect": [
+8,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"map/decorations/gray_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+8,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/green_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+56,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/light_blue_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+104,
+0,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/light_gray_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+16,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/lime_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+120,
+0,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/magenta_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+96,
+0,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/orange_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+88,
+0,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/pink_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+0,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/purple_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+32,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/red_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+64,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/red_marker": {
+"sheet": "map/map_icons.png",
+"rect": [
+16,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"map/decorations/red_x": {
+"sheet": "map/map_icons.png",
+"rect": [
+80,
+8,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/target_point": {
+"sheet": "map/map_icons.png",
+"rect": [
+8,
+8,
+8,
+8
+],
+"since": "1.8"
+},
+"map/decorations/target_x": {
+"sheet": "map/map_icons.png",
+"rect": [
+0,
+8,
+8,
+8
+],
+"since": "1.8"
+},
+"map/decorations/white_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+80,
+0,
+8,
+8
+],
+"since": "1.14"
+},
+"map/decorations/yellow_banner": {
+"sheet": "map/map_icons.png",
+"rect": [
+112,
+0,
+8,
+8
+],
+"since": "1.14"
+},
+"mob_effect/absorption": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+36,
+234,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/blindness": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+90,
+216,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/fire_resistance": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+126,
+216,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/glowing": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+72,
+234,
+18,
+18
+],
+"since": "1.9"
+},
+"mob_effect/haste": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+36,
+198,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/health_boost": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+126,
+234,
+18,
+18
+],
+"since": "1.9"
+},
+"mob_effect/hunger": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+18,
+216,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/invisibility": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+0,
+216,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/jump_boost": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+36,
+216,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/levitation": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+54,
+234,
+18,
+18
+],
+"since": "1.9"
+},
+"mob_effect/luck": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+90,
+234,
+18,
+18
+],
+"since": "1.9"
+},
+"mob_effect/mining_fatigue": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+54,
+198,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/nausea": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+54,
+216,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/night_vision": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+72,
+216,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/poison": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+108,
+198,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/regeneration": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+126,
+198,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/resistance": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+108,
+216,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/slowness": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+18,
+198,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/speed": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+0,
+198,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/strength": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+72,
+198,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/unluck": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+108,
+234,
+18,
+18
+],
+"since": "1.9"
+},
+"mob_effect/water_breathing": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+0,
+234,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/weakness": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+90,
+198,
+18,
+18
+],
+"since": "1.8"
+},
+"mob_effect/wither": {
+"sheet": "gui/container/inventory.png",
+"rect": [
+18,
+234,
+18,
+18
+],
+"since": "1.8"
+},
+"particle/angry": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+40,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/bubble": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+16,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/critical_hit": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+32,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/damage": {
+"sheet": "particle/particles.png",
+"rect": [
+24,
+32,
+8,
+8
+],
+"since": "1.9"
+},
+"particle/drip_fall": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+56,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/drip_hang": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+56,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/drip_land": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+56,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/effect_0": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+64,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/effect_1": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+64,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/effect_2": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+64,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/effect_3": {
+"sheet": "particle/particles.png",
+"rect": [
+24,
+64,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/effect_4": {
+"sheet": "particle/particles.png",
+"rect": [
+32,
+64,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/effect_5": {
+"sheet": "particle/particles.png",
+"rect": [
+40,
+64,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/effect_6": {
+"sheet": "particle/particles.png",
+"rect": [
+48,
+64,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/effect_7": {
+"sheet": "particle/particles.png",
+"rect": [
+56,
+64,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/enchanted_hit": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+32,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/flame": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+24,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/flash": {
+"sheet": "particle/particles.png",
+"rect": [
+32,
+16,
+32,
+32
+],
+"since": "1.8"
+},
+"particle/generic_0": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/generic_1": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/generic_2": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/generic_3": {
+"sheet": "particle/particles.png",
+"rect": [
+24,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/generic_4": {
+"sheet": "particle/particles.png",
+"rect": [
+32,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/generic_5": {
+"sheet": "particle/particles.png",
+"rect": [
+40,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/generic_6": {
+"sheet": "particle/particles.png",
+"rect": [
+48,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/generic_7": {
+"sheet": "particle/particles.png",
+"rect": [
+56,
+0,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/glint": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+40,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/glitter_0": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+88,
+8,
+8
+],
+"since": "1.9"
+},
+"particle/glitter_1": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+88,
+8,
+8
+],
+"since": "1.9"
+},
+"particle/glitter_2": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+88,
+8,
+8
+],
+"since": "1.9"
+},
+"particle/glitter_3": {
+"sheet": "particle/particles.png",
+"rect": [
+24,
+88,
+8,
+8
+],
+"since": "1.9"
+},
+"particle/glitter_4": {
+"sheet": "particle/particles.png",
+"rect": [
+32,
+88,
+8,
+8
+],
+"since": "1.9"
+},
+"particle/glitter_5": {
+"sheet": "particle/particles.png",
+"rect": [
+40,
+88,
+8,
+8
+],
+"since": "1.9"
+},
+"particle/glitter_6": {
+"sheet": "particle/particles.png",
+"rect": [
+48,
+88,
+8,
+8
+],
+"since": "1.9"
+},
+"particle/glitter_7": {
+"sheet": "particle/particles.png",
+"rect": [
+56,
+88,
+8,
+8
+],
+"since": "1.9"
+},
+"particle/heart": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+40,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/lava": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+24,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/note": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+32,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_a": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_b": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_c": {
+"sheet": "particle/particles.png",
+"rect": [
+24,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_d": {
+"sheet": "particle/particles.png",
+"rect": [
+32,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_e": {
+"sheet": "particle/particles.png",
+"rect": [
+40,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_f": {
+"sheet": "particle/particles.png",
+"rect": [
+48,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_g": {
+"sheet": "particle/particles.png",
+"rect": [
+56,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_h": {
+"sheet": "particle/particles.png",
+"rect": [
+64,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_i": {
+"sheet": "particle/particles.png",
+"rect": [
+72,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_j": {
+"sheet": "particle/particles.png",
+"rect": [
+80,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_k": {
+"sheet": "particle/particles.png",
+"rect": [
+88,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_l": {
+"sheet": "particle/particles.png",
+"rect": [
+96,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_m": {
+"sheet": "particle/particles.png",
+"rect": [
+104,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_n": {
+"sheet": "particle/particles.png",
+"rect": [
+112,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_o": {
+"sheet": "particle/particles.png",
+"rect": [
+120,
+112,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_p": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_q": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_r": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_s": {
+"sheet": "particle/particles.png",
+"rect": [
+24,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_t": {
+"sheet": "particle/particles.png",
+"rect": [
+32,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_u": {
+"sheet": "particle/particles.png",
+"rect": [
+40,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_v": {
+"sheet": "particle/particles.png",
+"rect": [
+48,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_w": {
+"sheet": "particle/particles.png",
+"rect": [
+56,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_x": {
+"sheet": "particle/particles.png",
+"rect": [
+64,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_y": {
+"sheet": "particle/particles.png",
+"rect": [
+72,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/sga_z": {
+"sheet": "particle/particles.png",
+"rect": [
+80,
+120,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spark_0": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+80,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spark_1": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+80,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spark_2": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+80,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spark_3": {
+"sheet": "particle/particles.png",
+"rect": [
+24,
+80,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spark_4": {
+"sheet": "particle/particles.png",
+"rect": [
+32,
+80,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spark_5": {
+"sheet": "particle/particles.png",
+"rect": [
+40,
+80,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spark_6": {
+"sheet": "particle/particles.png",
+"rect": [
+48,
+80,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spark_7": {
+"sheet": "particle/particles.png",
+"rect": [
+56,
+80,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spell_0": {
+"sheet": "particle/particles.png",
+"rect": [
+0,
+72,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spell_1": {
+"sheet": "particle/particles.png",
+"rect": [
+8,
+72,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spell_2": {
+"sheet": "particle/particles.png",
+"rect": [
+16,
+72,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spell_3": {
+"sheet": "particle/particles.png",
+"rect": [
+24,
+72,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spell_4": {
+"sheet": "particle/particles.png",
+"rect": [
+32,
+72,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spell_5": {
+"sheet": "particle/particles.png",
+"rect": [
+40,
+72,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spell_6": {
+"sheet": "particle/particles.png",
+"rect": [
+48,
+72,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/spell_7": {
+"sheet": "particle/particles.png",
+"rect": [
+56,
+72,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/splash_0": {
+"sheet": "particle/particles.png",
+"rect": [
+24,
+8,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/splash_1": {
+"sheet": "particle/particles.png",
+"rect": [
+32,
+8,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/splash_2": {
+"sheet": "particle/particles.png",
+"rect": [
+40,
+8,
+8,
+8
+],
+"since": "1.8"
+},
+"particle/splash_3": {
+"sheet": "particle/particles.png",
+"rect": [
+48,
+8,
+8,
+8
+],
+"since": "1.8"
+}
+}

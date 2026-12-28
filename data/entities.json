@@ -1,0 +1,642 @@
+{
+"copy": {
+"armorstand/wood": {
+"to": [
+"armorstand/armorstand"
+]
+},
+"beacon_beam": {
+"to": [
+"beacon/beacon_beam"
+]
+},
+"blaze": {
+"to": [
+"blaze/blaze"
+]
+},
+"boat/boat_oak": {
+"to": [
+"boat/oak"
+]
+},
+"boat/boat_spruce": {
+"to": [
+"boat/spruce"
+]
+},
+"boat/boat_birch": {
+"to": [
+"boat/birch"
+]
+},
+"boat/boat_jungle": {
+"to": [
+"boat/jungle"
+]
+},
+"boat/boat_acacia": {
+"to": [
+"boat/acacia"
+]
+},
+"boat/boat_darkoak": {
+"to": [
+"boat/dark_oak"
+]
+},
+"cat/black": {
+"to": [
+"cat/cat_black"
+]
+},
+"cat/ocelot": {
+"to": [
+"cat/ocelot"
+]
+},
+"cat/red": {
+"to": [
+"cat/cat_red"
+]
+},
+"cat/siamese": {
+"to": [
+"cat/cat_siamese"
+]
+},
+"chicken": {
+"to": [
+"chicken/chicken_temperate"
+]
+},
+"pig/pig": {
+"to": [
+"pig/pig_temperate"
+]
+},
+"creeper/creeper": {
+"to": [
+"creeper/creeper"
+]
+},
+"creeper/creeper_armor": {
+"to": [
+"creeper/creeper_armor"
+]
+},
+"elytra": {
+"to": [
+"equipment/wings/elytra"
+]
+},
+"enchanting_table_book": {
+"to": [
+"enchantment/enchanting_table_book"
+]
+},
+"end_gateway_beam": {
+"to": [
+"end_portal/end_gateway_beam"
+]
+},
+"end_portal": {
+"to": [
+"end_portal/end_portal"
+]
+},
+"endercrystal/endercrystal": {
+"to": [
+"end_crystal/end_crystal"
+]
+},
+"endercrystal/endercrystal_beam": {
+"to": [
+"end_crystal/end_crystal_beam"
+]
+},
+"end_crystal/end_crystal": {
+"to": [
+"end_crystal/end_crystal"
+]
+},
+"end_crystal/end_crystal_beam": {
+"to": [
+"end_crystal/end_crystal_beam"
+]
+},
+"enderdragon/dragon": {
+"to": [
+"enderdragon/dragon"
+]
+},
+"enderdragon/dragon_exploding": {
+"to": [
+"enderdragon/dragon_exploding"
+]
+},
+"enderdragon/dragon_eyes": {
+"to": [
+"enderdragon/dragon_eyes"
+]
+},
+"enderdragon/dragon_fireball": {
+"to": [
+"enderdragon/dragon_fireball"
+]
+},
+"enderman/enderman": {
+"to": [
+"enderman/enderman"
+]
+},
+"enderman/enderman_eyes": {
+"to": [
+"enderman/enderman_eyes"
+]
+},
+"endermite": {
+"to": [
+"endermite/endermite"
+]
+},
+"experience_orb": {
+"to": [
+"experience/experience_orb"
+]
+},
+"ghast/ghast": {
+"to": [
+"ghast/ghast"
+]
+},
+"ghast/ghast_shooting": {
+"to": [
+"ghast/ghast_shooting"
+]
+},
+"guardian": {
+"to": [
+"guardian/guardian"
+]
+},
+"guardian_beam": {
+"to": [
+"guardian/guardian_beam"
+]
+},
+"iron_golem": {
+"to": [
+"iron_golem/iron_golem"
+]
+},
+"iron_golem/iron_golem": {
+"to": [
+"iron_golem/iron_golem"
+]
+},
+"lead_knot": {
+"to": [
+"lead_knot/lead_knot"
+]
+},
+"minecart": {
+"to": [
+"minecart/minecart"
+]
+},
+"sheep/sheep_fur": {
+"to": [
+"sheep/sheep_wool"
+]
+},
+"shield_base": {
+"to": [
+"shield/shield_base"
+]
+},
+"shield_base_nopattern": {
+"to": [
+"shield/shield_base_nopattern"
+]
+},
+"banner_base": {
+"to": [
+"banner/banner_base"
+]
+},
+"shulker/spark": {
+"to": [
+"shulker/spark"
+]
+},
+"silverfish": {
+"to": [
+"silverfish/silverfish"
+]
+},
+"skeleton/skeleton": {
+"to": [
+"skeleton/skeleton"
+]
+},
+"skeleton/wither_skeleton": {
+"to": [
+"skeleton/wither_skeleton"
+]
+},
+"slime/slime": {
+"to": [
+"slime/slime"
+]
+},
+"snowman": {
+"to": [
+"snow_golem/snow_golem"
+]
+},
+"snow_golem": {
+"to": [
+"snow_golem/snow_golem"
+]
+},
+"spider/spider": {
+"to": [
+"spider/spider"
+]
+},
+"spider/cave_spider": {
+"to": [
+"spider/cave_spider"
+]
+},
+"spider_eyes": {
+"to": [
+"spider/spider_eyes"
+]
+},
+"squid": {
+"to": [
+"squid/squid"
+]
+},
+"squid/squid": {
+"to": [
+"squid/squid"
+]
+},
+"villager/villager": {
+"to": [
+"villager/villager"
+]
+},
+"witch": {
+"to": [
+"witch/witch"
+]
+},
+"wither/wither": {
+"to": [
+"wither/wither"
+]
+},
+"wither/wither_armor": {
+"to": [
+"wither/wither_armor"
+]
+},
+"wither/wither_invulnerable": {
+"to": [
+"wither/wither_invulnerable"
+]
+},
+"wolf/wolf": {
+"to": [
+"wolf/wolf"
+]
+},
+"wolf/wolf_angry": {
+"to": [
+"wolf/wolf_angry"
+]
+},
+"zombie/zombie": {
+"to": [
+"zombie/zombie"
+]
+},
+"zombie/husk": {
+"to": [
+"zombie/husk"
+]
+},
+"guardian_elder": {
+"to": [
+"guardian/guardian_elder"
+],
+"fill": [
+[
+16,
+11,
+12,
+2
+]
+]
+},
+"sheep/sheep": {
+"to": [
+"sheep/sheep"
+],
+"fill": [
+[
+0,
+16,
+16,
+4
+]
+]
+},
+"wolf/wolf_tame": {
+"to": [
+"wolf/wolf_tame"
+],
+"fill": [
+[
+28,
+0,
+8,
+7
+]
+]
+},
+"wolf/wolf_collar": {
+"to": [
+"wolf/wolf_collar"
+],
+"fill": [
+[
+0,
+0,
+64,
+32
+]
+]
+},
+"cow/cow": {
+"to": [
+"cow/cow_temperate"
+],
+"snout": true
+},
+"cow/mooshroom": {
+"to": [
+"cow/mooshroom_red"
+],
+"snout": true
+},
+"projectiles/arrow": {
+"to": [
+"projectiles/arrow"
+],
+"arrow": true
+},
+"projectiles/spectral_arrow": {
+"to": [
+"projectiles/arrow_spectral"
+],
+"arrow": true
+},
+"projectiles/tipped_arrow": {
+"to": [
+"projectiles/arrow_tipped"
+],
+"arrow": true
+},
+"arrow": {
+"to": [
+"projectiles/arrow"
+],
+"arrow": true,
+"only_if_absent": "projectiles/arrow"
+}
+},
+"skip": {
+"bat": "model redone in 1.20.3",
+"pig/pig_saddle": "saddle layout moved to equipment/",
+"slime/magmacube": "UV layout redone",
+"zombie_pigman": "replaced by the piglin model in 1.16",
+"horse/donkey": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/mule": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_black": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_brown": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_chestnut": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_creamy": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_darkbrown": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_gray": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_white": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_skeleton": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_zombie": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_markings_blackdots": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_markings_white": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_markings_whitedots": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/horse_markings_whitefield": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/armor/horse_armor_diamond": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/armor/horse_armor_gold": "horse model redone in 1.13 (128x128 to 64x64)",
+"horse/armor/horse_armor_iron": "horse model redone in 1.13 (128x128 to 64x64)",
+"rabbit/black": "rabbit model redone",
+"rabbit/brown": "rabbit model redone",
+"rabbit/caerbannog": "rabbit model redone",
+"rabbit/gold": "rabbit model redone",
+"rabbit/salt": "rabbit model redone",
+"rabbit/toast": "rabbit model redone",
+"rabbit/white": "rabbit model redone",
+"rabbit/white_splotched": "rabbit model redone",
+"villager/butcher": "1.14 split villagers into biome + profession layers",
+"villager/farmer": "1.14 split villagers into biome + profession layers",
+"villager/librarian": "1.14 split villagers into biome + profession layers",
+"villager/priest": "1.14 split villagers into biome + profession layers",
+"villager/smith": "1.14 split villagers into biome + profession layers",
+"zombie_villager/zombie_butcher": "1.14 split villagers into biome + profession layers",
+"zombie_villager/zombie_farmer": "1.14 split villagers into biome + profession layers",
+"zombie_villager/zombie_librarian": "1.14 split villagers into biome + profession layers",
+"zombie_villager/zombie_priest": "1.14 split villagers into biome + profession layers",
+"zombie_villager/zombie_smith": "1.14 split villagers into biome + profession layers",
+"zombie_villager/zombie_villager": "1.14 split villagers into biome + profession layers",
+"zombie/zombie_villager": "zombie villager layout changed"
+},
+"armor": {
+"chainmail_layer_1": "humanoid/chainmail",
+"chainmail_layer_2": "humanoid_leggings/chainmail",
+"diamond_layer_1": "humanoid/diamond",
+"diamond_layer_2": "humanoid_leggings/diamond",
+"gold_layer_1": "humanoid/gold",
+"gold_layer_2": "humanoid_leggings/gold",
+"iron_layer_1": "humanoid/iron",
+"iron_layer_2": "humanoid_leggings/iron",
+"leather_layer_1": "humanoid/leather",
+"leather_layer_2": "humanoid_leggings/leather",
+"netherite_layer_1": "humanoid/netherite",
+"netherite_layer_2": "humanoid_leggings/netherite",
+"leather_layer_1_overlay": "humanoid/leather_overlay",
+"leather_layer_2_overlay": "humanoid_leggings/leather_overlay",
+"turtle_layer_1": "humanoid/turtle_scute"
+},
+"paintings": {
+"alban": [
+32,
+0,
+16,
+16
+],
+"aztec": [
+16,
+0,
+16,
+16
+],
+"aztec2": [
+48,
+0,
+16,
+16
+],
+"bomb": [
+64,
+0,
+16,
+16
+],
+"burning_skull": [
+128,
+192,
+64,
+64
+],
+"bust": [
+32,
+128,
+32,
+32
+],
+"courbet": [
+32,
+32,
+32,
+16
+],
+"creebet": [
+128,
+32,
+32,
+16
+],
+"donkey_kong": [
+192,
+112,
+64,
+48
+],
+"fighters": [
+0,
+96,
+64,
+32
+],
+"graham": [
+16,
+64,
+16,
+32
+],
+"kebab": [
+0,
+0,
+16,
+16
+],
+"match": [
+0,
+128,
+32,
+32
+],
+"pigscene": [
+64,
+192,
+64,
+64
+],
+"plant": [
+80,
+0,
+16,
+16
+],
+"pointer": [
+0,
+192,
+64,
+64
+],
+"pool": [
+0,
+32,
+32,
+16
+],
+"sea": [
+64,
+32,
+32,
+16
+],
+"skeleton": [
+192,
+64,
+64,
+48
+],
+"skull_and_roses": [
+128,
+128,
+32,
+32
+],
+"stage": [
+64,
+128,
+32,
+32
+],
+"sunset": [
+96,
+32,
+32,
+16
+],
+"void": [
+96,
+128,
+32,
+32
+],
+"wanderer": [
+0,
+64,
+16,
+32
+],
+"wasteland": [
+96,
+0,
+16,
+16
+],
+"wither": [
+160,
+128,
+32,
+32
+]
+}
+}
